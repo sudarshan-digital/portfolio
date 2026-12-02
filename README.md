@@ -1,15 +1,25 @@
 # Sudarshan B S — Portfolio
 
-A responsive single-page personal portfolio for Sudarshan B S, Digital Marketing Specialist.
+A responsive orange, red, charcoal and warm-white Next.js portfolio for Sudarshan B S, Digital Marketing Specialist.
 
 ## Run locally
-Open `index.html` in a browser.
 
-## Deploy
-Upload the project to GitHub and import the repository into Vercel, or deploy the folder with any static hosting provider.
+1. Install Node.js.
+2. Open this folder in a terminal.
+3. Run:
 
-## Main sections
-Home, About, Services, Projects, Skills & Tools, Experience, Contact.
+```bash
+npm install
+npm run dev
+```
 
-## Projects
-Skillfloor, Eflot, Rubixe, NJ Granite, Nandi Cleaning Services, Samruddhi Cleaning Services.
+4. Open http://localhost:3000
+
+## Deploy to Vercel
+
+Push this project to GitHub, then import the repository at Vercel. Vercel will detect Next.js automatically.
+
+## Update content
+
+The main content is in `app/page.js`.
+Styling is in `app/globals.css`.
